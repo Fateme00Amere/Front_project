@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دفترچه نوت برداری</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-header">
+            <h1>To Do List</h1>
+        </div>
+        <div class="input-todo">
+                <input type="text" placeholder="Enter your note here">
+                <button>Add</button>
+            </div>
+            <ul class="todo-list">
+                <li>کار من <span class="icon">--</span></li>
+                <li>کار من <span class="icon">--</span></li>
+                <li>کار من <span class="icon">--</span></li>
+              
+            </ul>
+            <div class="info-box">
+                <span>you have <span class="pendingTasks">0</span> undone work</span>
+                <button>Delete All</button>
+            </div>
+
+    </div>
+
+    <div class="setting">
+       <button type="button" id="theme-toggle" aria-pressed="false">☼</button>
+       <div class="theme-controls">
+
+
+
+    <label>Backgroung color:
+        <input type="color" id="bgColorPicker" value="#32d1c4">
+    </label>
+    <label>Button color:
+        <input type="color" id="btnColorPicker" value="#32d1c4">
+    </label>
+</div>
+
+    </div>
+    
+</body>
+<script src="script.js"></script>
+</html>

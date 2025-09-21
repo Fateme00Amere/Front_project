@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+body{
+    direction: rtl;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom left ,#ffffff, var(--bg-color),#ffffff);
+  
+}
+
+body.dark {
+   direction: rtl;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom left ,#353434, var(--bg-color),#353434);
+} 
+.container{
+    max-width: 500px;
+    width: 500px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 5px;
+    margin: 100px auto;
+    box-shadow:0px 10px 15px rgba(0,0,0, 0.7);
+
+}
+.container .todo-header{
+    font-size: 22px;
+    text-align: center;
+    font-weight: bold;
+}
+.input-todo input{
+    width: 70%;
+    height: 30px;
+    border-radius: 3px;
+    border:1px solid #0f0d0d;
+    padding-right: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+
+}
+.input-todo {
+    margin: 40px;
+}
+.input-todo button{
+   border:1px solid #000000;
+   border-radius: 3px;
+     background-color: var(--btn-bg);
+  
+    margin-right: 10px;
+    width: 50px;
+    height: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 15px;
+    pointer-events: none;
+
+   
+    
+}
+.info-box button{
+   border:1px solid #000000;
+   border-radius: 3px;
+    background-color: var(--btn-bg);
+   
+    margin-right: 10px;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 15px;
+    pointer-events: none;
+    
+    
+}
+
+.input-todo button:hover,
+.info-box button:hover{
+    opacity: 0.9;
+    background-color: #ffffff ;
+
+}
+.todo-list li {
+    list-style: none;
+    margin-bottom: 10px;
+    background-color: var(--btn-bg);
+    padding: 10px 15px;
+    border-radius: 3px;
+     
+}
+.container .info-box{
+     display: flex;
+     margin-top: 20px;
+     width: 100%;
+     align-items: center;
+     justify-content: space-between;
+
+}
+.todo-list li .icon {
+    position: absolute;
+    left: 650px;
+    color: #fff;
+    background: #e74c3c;
+    transform: translateY(-25%);
+    text-align: center;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+    transition: all 0.3 ease;
+    padding: 10px 15px;
+    visibility: hidden;
+}
+
+.todo-list li:hover .icon {
+    left: 700px;
+    visibility:visible;
+
+}
+.input-todo button.active{
+    opacity: 1;
+    pointer-events: auto;
+}
+.info-box button.active{
+    opacity: 1;
+    pointer-events: auto;
+}
+#theme-toggle {
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 40px;
+    background-color: var(--btn-bg);
+    color: var(--bg-color);
+    border: none;
+    border-radius: 5px;
+}
+
+
+
+
+
